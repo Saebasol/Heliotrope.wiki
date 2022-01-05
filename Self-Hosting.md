@@ -10,27 +10,9 @@ If you build a docker image or run it yourself
 
 Everything is explained here, so check it out
 
-# Databases
-
-## Relational db
-
-Heliotrope supports various relational DBs through ORM.
-
-[Check the link](https://tortoise-orm.readthedocs.io/en/latest/databases.html) for supported DBs
-
-However, the recommended DB is MariaDB.
-
-Please check the deployment environment for more information.
-
-## Non-relational database
-
-Recommend [MongoDB Atlas Cloud Database](https://www.mongodb.com/cloud/atlas).
-
-You can use self-hosted MongoDB, but **keep in mind that you won't be able to use the search feature**
-
 # Using an already finished docker image
 
-WIP
+Goto: https://github.com/Saebasol/heliotrope-deploy
 
 # Build a docker image or run itself
 
@@ -48,19 +30,6 @@ git checkout master
 ```
 python -m pip -U pip
 pip install -r ./requirements/deps.txt
-```
-
-## Change the mirroring item
-
-You can replace index_file with something else on that [line](https://github.com/Saebasol/Heliotrope/blob/5b4ffd20a21c22250a558cd62ade15858502f670/heliotrope/request/hitomi.py#L66).
-
-Items that can be replaced are as follows.
-
-```
-"index-all.nozomi"
-"index-english.nozomi"
-"index-korean.nozomi"
-... and more
 ```
 
 ## Change the mirroring interval
