@@ -32,12 +32,6 @@ python -m pip -U pip
 pip install -r ./requirements/deps.txt
 ```
 
-## Change the mirroring interval
-
-Please refer to that [line](https://github.com/Saebasol/Heliotrope/blob/5b4ffd20a21c22250a558cd62ade15858502f670/heliotrope/server.py#L59).
-
-The default is 3600 seconds (1 hour).
-
 ## Docker Build
 
 Just run ``docker build .``
