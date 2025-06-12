@@ -1,1 +1,1 @@
-https://api.saebasol.org/docs
+https://heliotrope.saebasol.org/docs
