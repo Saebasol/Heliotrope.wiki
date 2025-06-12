@@ -12,7 +12,7 @@ Everything is explained here, so check it out
 
 # Using an already finished docker image
 
-Goto: https://github.com/Saebasol/heliotrope-deploy
+Goto: https://github.com/Saebasol/Bouchet
 
 # Build a docker image or run itself
 
