@@ -28,8 +28,9 @@ git checkout master
 ## Install dependencies
 
 ```
-python -m pip -U pip
-pip install -r ./requirements/deps.txt
+python -m venv .venv
+pip install poetry
+poetry install
 ```
 
 ## Docker Build
