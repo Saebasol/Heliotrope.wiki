@@ -34,7 +34,7 @@ You can specify a JSON configuration file using the `--config` argument, or by s
 All configuration options can be set via command line arguments.
 
 ```bash
-python -m heliotrope --host 0.0.0.0 --port 8080 
+python -m heliotrope --help
 ```
 
 ### Environment Variables
