@@ -74,7 +74,7 @@ export HELIOTROPE_GALLERYINFO_DB_URL="postgresql+asyncpg://user:pass@localhost/d
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
-| `GALLERYINFO_DB_URL` | string | `""` | PostgreSQL database URL for gallery information |
+| `GALLERYINFO_DB_URL` | string | `""` | database URL for gallery information (Recommend PostgresSQL)|
 | `INFO_DB_URL` | string | `""` | MongoDB URL for additional information |
 | `USE_ATLAS_SEARCH` | boolean | `false` | Use MongoDB Atlas Search features |
 
