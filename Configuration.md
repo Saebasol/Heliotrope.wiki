@@ -39,7 +39,7 @@ python -m heliotrope --help
 
 ### Environment Variables
 
-Environment variables use the `HELIOTROPE_` prefix.
+Environment variables use the `HELIOTROPE_` prefix and configuration values ​​are loaded as environment variables only when `HELIOTROPE_USE_ENV` is set to `true`.
 
 > Note: List values in environment variables should be JSON-formatted strings.
 ```bash
