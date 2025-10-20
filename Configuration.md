@@ -43,6 +43,7 @@ Environment variables use the `HELIOTROPE_` prefix and configuration values â€‹â
 
 > Note: List values in environment variables should be JSON-formatted strings.
 ```bash
+export HELIOTROPE_USE_ENV='true'
 export HELIOTROPE_HOST=0.0.0.0
 export HELIOTROPE_PORT=8080
 export HELIOTROPE_GALLERYINFO_DB_URL="postgresql+asyncpg://user:pass@localhost/db"
