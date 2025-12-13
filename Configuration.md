@@ -24,7 +24,6 @@ You can specify a JSON configuration file using the `--config` argument, or by s
     "WORKERS": 4,
     "DEBUG": false,
     "PRODUCTION": true,
-    "MIRRORING_DELAY": 1800,
     "INDEX_FILES": ["index-japanese.nozomi"]
 }
 ```
