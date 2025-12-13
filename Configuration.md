@@ -79,72 +79,9 @@ export HELIOTROPE_GALLERYINFO_DB_URL="postgresql+asyncpg://user:pass@localhost/d
 | `INFO_DB_URL` | string | `""` | MongoDB URL for additional information |
 | `USE_ATLAS_SEARCH` | boolean | `false` | Use MongoDB Atlas Search features |
 
-### Mirroring Configuration
-
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| `INDEX_FILES` | list[string] | `["index-english.nozomi"]` | Index files to use for mirroring |
-| `MIRRORING_DELAY` | integer | `3600` | Delay between mirroring tasks (seconds) |
-| `MIRRORING_REMOTE_CONCURRENT_SIZE` | integer | `50` | Concurrent requests to remote server |
-| `MIRRORING_LOCAL_CONCURRENT_SIZE` | integer | `25` | Concurrent requests to local database |
-
-#### Supported Index Files
-
-```json
-[
-   "index-albanian.nozomi",
-   "index-all.nozomi",
-   "index-arabic.nozomi",
-   "index-bulgarian.nozomi",
-   "index-burmese.nozomi",
-   "index-catalan.nozomi",
-   "index-cebuano.nozomi",
-   "index-chinese.nozomi",
-   "index-czech.nozomi",
-   "index-danish.nozomi",
-   "index-dutch.nozomi",
-   "index-english.nozomi",
-   "index-esperanto.nozomi",
-   "index-estonian.nozomi",
-   "index-finnish.nozomi",
-   "index-french.nozomi",
-   "index-german.nozomi",
-   "index-greek.nozomi",
-   "index-hebrew.nozomi",
-   "index-hindi.nozomi",
-   "index-hungarian.nozomi",
-   "index-icelandic.nozomi",
-   "index-indonesian.nozomi",
-   "index-italian.nozomi",
-   "index-japanese.nozomi",
-   "index-javanese.nozomi",
-   "index-korean.nozomi",
-   "index-latin.nozomi",
-   "index-mongolian.nozomi",
-   "index-norwegian.nozomi",
-   "index-persian.nozomi",
-   "index-polish.nozomi",
-   "index-portuguese.nozomi",
-   "index-romanian.nozomi",
-   "index-russian.nozomi",
-   "index-serbian.nozomi",
-   "index-slovak.nozomi",
-   "index-spanish.nozomi",
-   "index-swedish.nozomi",
-   "index-tagalog.nozomi",
-   "index-thai.nozomi",
-   "index-turkish.nozomi",
-   "index-ukrainian.nozomi",
-   "index-vietnamese.nozomi"
-]
-```
-
 ### Task Scheduling Configuration
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `REFRESH_DELAY` | integer | `86400` | Delay between refresh ggjs tasks (seconds) |
-| `INTEGRITY_PARTIAL_CHECK_DELAY` | integer | `21600` | Delay between partial integrity checks (seconds) |
-| `INTEGRITY_ALL_CHECK_DELAY` | integer | `432000` | Delay between full integrity checks (seconds) |
-| `INTEGRITY_PARTIAL_CHECK_RANGE_SIZE` | integer | `100` | Range size for integrity checks |
 
